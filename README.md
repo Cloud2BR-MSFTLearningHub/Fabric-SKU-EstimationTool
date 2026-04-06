@@ -2,14 +2,13 @@
 
 Costa Rica
 
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[brown9804](https://github.com/brown9804)
+[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/) [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
 Last updated: 2025-10-15
 
 ----------
 
-> This tool is for helping with Fabric SKU estimations and that it is an illustrative, [non-official tool](https://microsoftcloudessentials-learninghub.github.io/Fabric-SKU-EstimationTool/), is intended for estimation purposes only. A more comprehensive [Microsoft Capacity Estimator tool](https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator) `is now in public preview General Availability (GA)`. Please stay tuned for updates. 
+> This tool is for helping with Fabric SKU estimations and that it is an illustrative, [non-official tool](https://cloud2br-msftlearninghub.github.io/Fabric-SKU-EstimationTool/), is intended for estimation purposes only. A more comprehensive [Microsoft Capacity Estimator tool](https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator) `is now in public preview General Availability (GA)`. Please stay tuned for updates. 
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
@@ -24,7 +23,7 @@ Last updated: 2025-10-15
 <summary><b> Before Fabric</b> (Click to expand)</summary>
 
 <p float="left">
-  <img src="https://github.com/brown9804/MSCloudEssentials_LPath/assets/24630902/c47ad7c0-375e-4257-b56e-7b3b89619e2f" width="450" height="200" />
+  <img src="assets/before-fabric.png" width="450" height="200" />
   <img src="https://github.com/user-attachments/assets/1cbb0198-774c-498d-ab60-2f4c8e2a4218" width="350" height="190" />
 </p>
 
