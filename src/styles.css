@@ -72,3 +72,52 @@ button[type="button"]:last-child {
     background-color: #f44336;
     color: #fff;
 }
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f7fb;
+    line-height: 1.65;
+}
+
+.container {
+    width: calc(100% - 2rem);
+    max-width: 1120px;
+    margin: 1rem auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    border: 1px solid #c2d4e5;
+    border-radius: 12px;
+}
+
+h1, h2 {
+    color: #003366;
+}
+
+.blue {
+    background: #eaf2fa;
+    border-color: #003366;
+}
+
+select, input, button {
+    font: inherit;
+}
+
+button[type="button"] {
+    background: #003366;
+}
+
+button[type="button"]:hover {
+    background: #004a99;
+}
+
+button[type="button"]:last-child {
+    background: #eaf2fa;
+    color: #003366;
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+    outline: 3px solid #004a99;
+    outline-offset: 3px;
+}
