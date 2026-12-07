@@ -8,7 +8,9 @@ Last updated: 2025-10-15
 
 ----------
 
-> This tool is for helping with Fabric SKU estimations and that it is an illustrative, [non-official tool](https://cloud2br-msftlearninghub.github.io/Fabric-SKU-EstimationTool/), is intended for estimation purposes only. A more comprehensive [Microsoft Capacity Estimator tool](https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator) `is now in public preview General Availability (GA)`. Please stay tuned for updates. 
+> This [unofficial helper](https://cloud2br-msftlearninghub.github.io/Fabric-SKU-EstimationTool/) is a historical illustration, not a validated sizing or purchasing tool. Its calculations use arbitrary example weights and a placeholder external API, not Microsoft consumption rates. They impose an outdated F64 minimum for Copilot and cap results at F2048 even for larger inputs. Do not use the output as a sizing recommendation. On calculation, the browser contacts the third-party JSONPlaceholder service; the request does not include form inputs.
+
+> For planning, use the [Microsoft Fabric SKU Estimator (preview)](https://www.microsoft.com/en-us/microsoft-fabric/capacity-estimator), check [capacity planning guidance](https://learn.microsoft.com/en-us/fabric/enterprise/plan-capacity), and validate with representative workloads and the Capacity Metrics app. Copilot requirements vary by experience; [Power BI Copilot](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction) supports paid F2 or higher or eligible P1 or higher capacity, subject to other prerequisites.
 
 <details>
 <summary><b>List of References</b> (Click to expand)</summary>
